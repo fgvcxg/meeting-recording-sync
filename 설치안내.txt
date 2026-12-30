@@ -1,0 +1,7 @@
+회의녹음 동기화 v1.0.3 — 사용자 설치 안내
+
+이 배포본은 소스 코드입니다. 기존 개발자의 APK 서명 키, 계정, OAuth 클라이언트는 포함하지 않습니다.
+README.md의 설치와 Google Drive 설정을 참고하여 Android Studio 또는 Gradle Wrapper로 본인 APK를 작성하고, 본인 키로 서명한 후 Google Cloud에서 해당 패키지 및 실제 인증서 SHA-1에 맞는 Android OAuth 클라이언트를 등록하세요.
+본인 휴대폰에 설치하신 뒤 일반 녹음 폴더와 Google Drive를 연결하고 자동 동기화를 시작하세요.
+새 녹음은 파일명·수정시각·크기만 먼저 검토 요청 JSON으로 전송합니다. 해당 JSON의 이름을 승인(approved)으로 변경한 경우에만 원음이 업로드됩니다. 거절(skipped)하면 원음은 전송되지 않습니다. 앱에서 회의록 자동 생성이나 전사를 진행하지는 않습니다.
+자세한 승인 규격, Android 절전 유의사항, 테스트 방법은 README.md에 있습니다.
